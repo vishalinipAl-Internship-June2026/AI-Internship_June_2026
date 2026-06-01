@@ -1,1 +1,0 @@
-# AI-Internship_June_2026
